@@ -1,0 +1,10 @@
+build/
+private/
+__pycache__/
+
+# Keep generated credentials and firmware images private even if copied elsewhere.
+password.h
+*.hex
+*.bin
+*.elf
+*.o
